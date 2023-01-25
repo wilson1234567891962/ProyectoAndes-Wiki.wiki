@@ -3,7 +3,7 @@
 | Identificador  Epica        | Funcionalidad | Descripción    | Tipo de aplicativo | 
 |------------------------|--------------|-----------------|-----------------|
 | [EP001](EP001) | Compra | La aplicación a desarrollar debe apoyar la labor de compra de productos a fabricantes e importadores. | ***Aplicativo web*** |
-| EP002 | Ventas | La nueva aplicación debe permitir todo el manejo de la fuerza de ventas. | ***Aplicativo web*** |
+| [EP002](EP002)| Ventas | La nueva aplicación debe permitir todo el manejo de la fuerza de ventas. | ***Aplicativo web*** |
 | EP004 | Bodega y almacenamiento | La aplicación a desarrollar debe permitir conocer la ubicación y cantidad de cada producto que se encuentre en cada una de las bodegas de un país. | ***Aplicación Web*** |
 | EP005 | Logística y distribución | La aplicación debe controlar toda la preparación, empaque y carga de los productos dentro de los camiones. | ***Aplicación Web*** |
 

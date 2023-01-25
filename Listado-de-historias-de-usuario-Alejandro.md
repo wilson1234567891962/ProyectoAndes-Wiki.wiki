@@ -11,7 +11,7 @@
 #### Listado de epicas moviles
 | Identificador  Epica        | Funcionalidad | Descripción    | Tipo de aplicativo | 
 |------------------------|--------------|-----------------|-----------------|
-| EPM001 | Ventas | La nueva aplicación debe recordarle a un vendedor las citas diarias pactadas con sus clientes | ***Aplicación Movil*** |
+| [EPM001](EPM001) | Ventas | La nueva aplicación debe recordarle a un vendedor las citas diarias pactadas con sus clientes | ***Aplicación Movil*** |
 | EPM002 | Logística y distribución | El sistema debe ir notificando a un equipo de entrega dentro del camión (condutor y ayudantes) cuáles clientes debe ir visitando y los productos que debe entregar en dicha parada. | ***Aplicación Movil*** |
 
 

@@ -2,7 +2,7 @@
 
 | Identificador  Epica        | Funcionalidad | Descripción    | Tipo de aplicativo | 
 |------------------------|--------------|-----------------|-----------------|
-| HU001 | Compra | La aplicación a desarrollar debe apoyar la labor de compra de productos a fabricantes e importadores. | ***Aplicativo web*** |
+| [HU001](HU001) | Compra | La aplicación a desarrollar debe apoyar la labor de compra de productos a fabricantes e importadores. | ***Aplicativo web*** |
 | HU002 | Ventas | La nueva aplicación debe permitir todo el manejo de la fuerza de ventas. | ***Aplicativo web*** |
 | HU004 | Bodega y almacenamiento | La aplicación a desarrollar debe permitir conocer la ubicación y cantidad de cada producto que se encuentre en cada una de las bodegas de un país. | ***Aplicación Web*** |
 | HU005 | Logística y distribución | La aplicación debe controlar toda la preparación, empaque y carga de los productos dentro de los camiones. | ***Aplicación Web*** |

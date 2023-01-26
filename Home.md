@@ -1,4 +1,4 @@
-## Ingeniería de Software para Aplicaciones Móviles
+## Proyecto 1
 
 Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 

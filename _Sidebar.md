@@ -3,3 +3,5 @@
 * [Épicas y Features asociados al proyecto. Juan Jose](Listado-de-historias-de-usuario-Juan)
 * [Acta de constitucion](Acta-constitucion)
 * [Video de reunion](Vide-reunion)
+
+#### Semana 2

@@ -1,0 +1,7 @@
+#### Listado de epicas web
+
+| Identificador  Epica        | Funcionalidad | Descripción    | Tipo de aplicativo | 
+|------------------------|--------------|-----------------|-----------------|
+| [EP002](EP002)| Ventas | La nueva aplicación debe permitir todo el manejo de la fuerza de ventas. | ***Aplicativo web*** |
+| [EP003](EP003)| Bodega y almacenamiento | La aplicación a desarrollar debe permitir conocer la ubicación y cantidad de cada producto que se encuentre en cada una de las bodegas de un país. | ***Aplicación Web*** |
+| [EP004](EP004) | Logística y distribución | La aplicación debe controlar toda la preparación, empaque y carga de los productos dentro de los camiones. | ***Aplicación Web*** |

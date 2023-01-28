@@ -1,2 +1,2 @@
 ### Link de la acta de constitucion 
-https://uniandes-my.sharepoint.com/:v:/g/personal/w_gonzalezg_uniandes_edu_co/ESMLUbO-noFBuV57xUvB7TEBr66Dp8eHpaXNDOOaJpVT6A?e=hvfgBU
+https://uniandes-my.sharepoint.com/:w:/r/personal/w_gonzalezg_uniandes_edu_co/Documents/Proyecto%20uno/Semana%201/Acta%20de%20constituci%C3%B3n%20.docx?d=w777437da464f4cbb96d511ed850a0d32&csf=1&web=1&e=UE8BgJ

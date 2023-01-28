@@ -1,6 +1,8 @@
 ## Proyecto 1
 
-Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
+Bienvenidos a la wiki del proyecto de nuestro equipo de trabajo
+
+**Grupo 5**
 
 |Nombre|Email|Usuario|
 |---|---|---|

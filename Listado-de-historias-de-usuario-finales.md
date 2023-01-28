@@ -1,4 +1,4 @@
-#### Listado de epicas web
+#### Listado de epicas
 
 | Identificador  Epica        | Funcionalidad | Descripción    | Tipo de aplicativo | 
 |------------------------|--------------|-----------------|-----------------|

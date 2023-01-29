@@ -7,3 +7,5 @@
 
 #### Semana 2
 * [Especificar los requisitos de calidad, restricciones, visión de arquitectura](Requisitos-calidad-vision)
+* [Desarrollar el plan general de trabajo para el proyecto.](Plan-de-trabajo)
+* [Elaborar el documento de estrategias de pruebas.](estrategias-de-pruebas)

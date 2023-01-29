@@ -6,3 +6,4 @@
 * [Avance de epicas y features. Juan José](Listado-de-historias-de-usuario-Juan-José)
 
 #### Semana 2
+* [Especificar los requisitos de calidad, restricciones, visión de arquitectura](Requisitos-calidad-vision)

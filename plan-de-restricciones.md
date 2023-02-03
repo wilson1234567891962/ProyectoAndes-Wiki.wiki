@@ -40,5 +40,13 @@
 |  |  * Se debe recibir un correo valido del dominio xxxx@gmail.com   | 
 |  |  * Se debe garantizar que cuando se va consultar el producto se solicite autenticación para garantizar la confidencialidad de los datos   | 
 
+| Identificador           | BA005                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe permitir consultar productos por bodega y consultar productos por categoria.         | 
+| Descripción             | Como usuario le doy click para consultar los productos por bodega y categoria quiero ver la información en menos de 1 minuto.     | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Recibir un correo electrónico con la información  del producto  | 
+|  |  * Se debe recibir un correo valido del dominio xxxx@gmail.com   | 
+|  |  * Se debe garantizar que cuando se va consultar el producto se solicite autenticación para garantizar la confidencialidad de los datos   | 
 
 

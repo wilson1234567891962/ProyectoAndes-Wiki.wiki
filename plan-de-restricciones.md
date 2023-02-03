@@ -86,3 +86,14 @@
 |  |  * Se debe visualizar un push notification en el celular.   | 
 |  |  * Debo ver un detalle resumido de la cita   | 
 |  |  * La información visualizada en el push notification se debe garantizar que corresponda al vendedor.  | 
+
+
+| Identificador           | BA010                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | El aplicativo debe permitir documentar el resultado de la visita y toda aquella información que pueda servir para mejorar las ventas con un cliente     | 
+| Descripción             | Como usuario quiero poder  documentar el resultado de la visita e enviar la información en menos de 1 minuto al sistema | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Se debe enviar la información de manera segura a traves de un protocolo seguro.    | 
+|  |  * Se debe tener TSL  en la comunicación.   | 
+|  |  * Se debe estar autenticado en el sistema para poder enviar la documentación de la visita. | 
+

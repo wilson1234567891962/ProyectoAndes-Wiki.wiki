@@ -49,4 +49,12 @@
 |  |  * Se debe recibir un correo valido del dominio xxxx@gmail.com   | 
 |  |  * Se debe garantizar que cuando se va consultar el producto se solicite autenticación para garantizar la confidencialidad de los datos   | 
 
+| Identificador           | BA006                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | El sistema debe generar las guías de entrega para cada camión (Guia de entrega)        | 
+| Descripción             | Como usuario cuando le doy click para consultar las guías de entrega de cada camión debo poder consultar la información en menos de 1 minuto.     | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Se debe pedir estar autenticado en el sistema para poder consultar la información del camion para poder garantizar la confidencialidad  | 
+|  |  * La información debe viajar con protocolo seguro (https)   | 
+|  |  * La información debe viajar con un tsl  | 
 

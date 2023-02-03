@@ -1,8 +1,6 @@
 ### Documento
 [restricciones.pptx](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10561948/PodHandler.pptx)
 
-### Documento
-[restricciones.pptx](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10561948/PodHandler.pptx)
 
 ## Historia de backlog de arquitectura
 
@@ -31,6 +29,16 @@
 |  |  * Traer la información de los productos en menos de 1 minuto  | 
 |  |  * La información debe viajar cifrada con TSL   | 
 |  |  * Se debe garantizar que los productos consultados este autorizado por el usuario, es decir se debe garantizar la confidencialidad de la informacion   | 
+
+
+| Identificador           | BA004                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe generar alarmas y notificaciones en aquellos productos que están próximos a vencerse.         | 
+| Descripción             | Como usuario quiero que cuando un producto este proximo a vencerse  recibir un recordatorio un correo electrónico dos dias antes de vencerse el producto     | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Recibir un correo electrónico con la información  del producto  | 
+|  |  * Se debe recibir un correo valido del dominio xxxx@gmail.com   | 
+|  |  * Se debe garantizar que cuando se va consultar el producto se solicite autenticación para garantizar la confidencialidad de los datos   | 
 
 
 

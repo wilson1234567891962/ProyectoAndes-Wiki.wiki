@@ -78,3 +78,11 @@
 |  |  * La información debe viajar con un tsl  | 
 
 
+| Identificador           | BA009                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe recordarle al vendedor sus citas diarias pactadas con sus clientes     | 
+| Descripción             | Como usuario quiero poder visualizar las citas diarias pactadas con los clientes  en la celular | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Se debe visualizar un push notification en el celular.   | 
+|  |  * Debo ver un detalle resumido de la cita   | 
+|  |  * La información visualizada en el push notification se debe garantizar que corresponda al vendedor.  | 

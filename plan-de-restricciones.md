@@ -58,3 +58,23 @@
 |  |  * La información debe viajar con protocolo seguro (https)   | 
 |  |  * La información debe viajar con un tsl  | 
 
+
+| Identificador           | BA007                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe permitir consultar el inventarios de productos     | 
+| Descripción             | Como usuario cuando le doy click para  consultar el inventarios de productos  debe responder en menos de 1 minuto.   | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Se debe estar autenticado en el sistema para poder visualizar la información adicional   | 
+|  |  * La información debe viajar con protocolo seguro (https)   | 
+|  |  * La información debe viajar con un tsl  | 
+
+| Identificador           | BA008                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe permitir crear las ordenes de compra para los clientes de un vendedor.     | 
+| Descripción             | Como usuario cuando le doy click  para crear las ordenes de compra para los clientes de un vendedor debe responder la interfaz en menos de 1 minuto.  | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Se debe estar autenticado en el sistema para poder crear las ordenes   | 
+|  |  * La información debe viajar con protocolo seguro (https)   | 
+|  |  * La información debe viajar con un tsl  | 
+
+

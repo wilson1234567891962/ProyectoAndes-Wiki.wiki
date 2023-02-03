@@ -1,8 +1,8 @@
 ### Documento de pruebas de estrategia
-[Estrategias de pruebas](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10556537/EstrategiaPruebas.docx)
+[Estrategias de pruebas](https://uniandes-my.sharepoint.com/:f:/g/personal/w_gonzalezg_uniandes_edu_co/ErwXe1t2VJRMrpcbA4k5RMwBGa1vJw3C4sIqAt3S0O_t4Q?e=nXOCSH)
 
 
 ### Excel con el inventario de pruebas
 
 
-[Inventario de pruebas.xlsx](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10560913/Copia.de.Inventario.de.pruebas.xlsx)
+[Inventario de pruebas.xlsx](https://uniandes-my.sharepoint.com/:f:/g/personal/w_gonzalezg_uniandes_edu_co/ErwXe1t2VJRMrpcbA4k5RMwBGa1vJw3C4sIqAt3S0O_t4Q?e=nXOCSH)

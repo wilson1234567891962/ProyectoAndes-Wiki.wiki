@@ -1,2 +1,28 @@
 ### Documento
 [restricciones.pptx](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10561948/PodHandler.pptx)
+
+### Documento
+[restricciones.pptx](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10561948/PodHandler.pptx)
+
+## Historia de backlog de arquitectura
+
+| Identificador           | BA001                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe permitir consultar por localizacion y cantidad de cada producto que se encuentre en cada una de las bodegas de un país            | 
+| Descripción             | Cuando el  usuario le de click para  poder consultar los productos que se encuentra en las bodegas quiero poder traer la información en menos de un minuto.    | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Traer la información de los productos en menos de 1 minuto  | 
+|  |  * La información debe viajar cifrada con TSL   | 
+
+
+| Identificador           | BA002                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe permitir consultar por localizacion y cantidad de cada producto que se encuentre en cada una de las bodegas de un país            | 
+| Descripción             | Cuando el  usuario le de click para  poder ver la localización los productos debe visualizarse en menos de un minuto   | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Traer la información de los productos en menos de 1 minuto  | 
+|  |  * La información debe viajar cifrada con TSL   | 
+
+
+
+

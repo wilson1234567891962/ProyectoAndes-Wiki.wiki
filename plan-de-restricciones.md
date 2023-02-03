@@ -23,6 +23,14 @@
 |  |  * Traer la información de los productos en menos de 1 minuto  | 
 |  |  * La información debe viajar cifrada con TSL   | 
 
+| Identificador           | BA003                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | La aplicación debe permitir consultar los productos perecederos con sus fechas de caducidad           | 
+| Descripción             | Cuando el  usuario le de click para  poder consultar los productos perecederos con sus fechas de caducidad debe visualizarse la información en menos de 1 minuto.   | 
+| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
+|  |  * Traer la información de los productos en menos de 1 minuto  | 
+|  |  * La información debe viajar cifrada con TSL   | 
+|  |  * Se debe garantizar que los productos consultados este autorizado por el usuario, es decir se debe garantizar la confidencialidad de la informacion   | 
 
 
 

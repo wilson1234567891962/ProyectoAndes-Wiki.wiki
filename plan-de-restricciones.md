@@ -1,5 +1,5 @@
 ### Documento
-[restricciones.pptx](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10561948/PodHandler.pptx)
+[restricciones.pptx](https://uniandes-my.sharepoint.com/:f:/g/personal/w_gonzalezg_uniandes_edu_co/ErwXe1t2VJRMrpcbA4k5RMwBGa1vJw3C4sIqAt3S0O_t4Q?e=nXOCSH)
 
 
 ## Historia de backlog de arquitectura

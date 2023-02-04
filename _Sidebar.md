@@ -8,5 +8,6 @@
 #### Semana 2
 * [Desarrollar el plan general de trabajo para el proyecto.](Plan-de-trabajo)
 * [Hoja de trabajo con objetivos, restricciones,  requisitos de calidad  e historias de arquitectura en la plataforma escogida (DevOps, Jira, GitHub.](plan-de-restricciones)
+* [Documento de estrategia de pruebas](estrategias-de-pruebas)
 * [Especificar los requisitos de calidad, restricciones, visión de arquitectura](Requisitos-calidad-vision)
-* [Elaborar el documento de estrategias de pruebas.](estrategias-de-pruebas)
+

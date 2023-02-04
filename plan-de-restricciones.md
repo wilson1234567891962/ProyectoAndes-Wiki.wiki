@@ -4,6 +4,13 @@
 
 ## Historia de backlog de arquitectura
 
+| Nro           | Como                    | Cuando | Dado que | Quiero | Para | Esto debe suceder (Disponibilidad)  |
+|-------------------------|-------------| -------------| --------------------| -------------------| -----------| ---------|
+
+
+
+
+
 | Identificador           | BA001                    | 
 |-------------------------|--------------------------------| 
 | Nombre                  | La aplicación debe permitir consultar por localizacion y cantidad de cada producto que se encuentre en cada una de las bodegas de un país            | 

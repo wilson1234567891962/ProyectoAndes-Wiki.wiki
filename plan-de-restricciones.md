@@ -4,48 +4,15 @@
 
 ## Historia de backlog de arquitectura
 
-| Nro           | Como                    | Cuando | Dado que | Quiero | Para | Esto debe suceder (Disponibilidad)  |
-|-------------------------|-------------| -------------| --------------------| -------------------| -----------| ---------|
+| Nro           | Como  | Cuando | Dado que | Quiero | Para | Esto debe suceder (Disponibilidad)  |
+|----|-------------| ------ | ---- | --------| ----- | ---- |
+| BA001 | Usuario | cuando le de click para  poder consultar los productos que se encuentra en las bodegas  | El sistema debe responder con normalidad la información | Ver los productos que se encuentran disponibles | Conocer los productos disponibles en cada bodega | Esto debe responder maximo al minuto |
+| BA002 | Usuario | cuando le de click para  ver la localización los productos  | El sistema debe responder con normalidad la información | ver  la ubicación de los productos en las bodegas | Mostrar la ubicación del producto | Esto debe responder maximo al minuto |
+| BA003 | Usuario | cuando le de click para  poder consultar los productos perecederos  | El sistema debe responder con normalidad la información | ver la fecha de caducidad de los productos | Conocer la caducidad de los productos | Esto debe responder maximo al minuto |
+| BA004 | Aplicativo | cuando un producto este pronto a vencerse | El sistema debe  enviar la alerta | Recibir una notificacion con el producto que se va caducar  | Conocer la caducidad de los productos | Esto debe suceder el 99.93% de las veces |
 
 
 
-
-
-| Identificador           | BA001                    | 
-|-------------------------|--------------------------------| 
-| Nombre                  | La aplicación debe permitir consultar por localizacion y cantidad de cada producto que se encuentre en cada una de las bodegas de un país            | 
-| Descripción             | Cuando el  usuario le de click para  poder consultar los productos que se encuentra en las bodegas quiero poder traer la información en menos de un minuto.    | 
-| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
-|  |  * Traer la información de los productos en menos de 1 minuto  | 
-|  |  * La información debe viajar cifrada con TSL   | 
-
-
-| Identificador           | BA002                    | 
-|-------------------------|--------------------------------| 
-| Nombre                  | La aplicación debe permitir consultar por localizacion y cantidad de cada producto que se encuentre en cada una de las bodegas de un país            | 
-| Descripción             | Cuando el  usuario le de click para  poder ver la localización los productos debe visualizarse en menos de un minuto   | 
-| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
-|  |  * Traer la información de los productos en menos de 1 minuto  | 
-|  |  * La información debe viajar cifrada con TSL   | 
-
-| Identificador           | BA003                    | 
-|-------------------------|--------------------------------| 
-| Nombre                  | La aplicación debe permitir consultar los productos perecederos con sus fechas de caducidad           | 
-| Descripción             | Cuando el  usuario le de click para  poder consultar los productos perecederos con sus fechas de caducidad debe visualizarse la información en menos de 1 minuto.   | 
-| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
-|  |  * Traer la información de los productos en menos de 1 minuto  | 
-|  |  * La información debe viajar cifrada con TSL   | 
-|  |  * Se debe garantizar que los productos consultados este autorizado por el usuario, es decir se debe garantizar la confidencialidad de la informacion   | 
-
-
-| Identificador           | BA004                    | 
-|-------------------------|--------------------------------| 
-| Nombre                  | La aplicación debe generar alarmas y notificaciones en aquellos productos que están próximos a vencerse.         | 
-| Descripción             | Como usuario quiero que cuando un producto este proximo a vencerse  recibir un recordatorio un correo electrónico dos dias antes de vencerse el producto     | 
-| Criterios de aceptación | Como criterio de aceptación para esta historia debe cumplirse lo siguiente:  | 
-|  |  * Recibir un correo electrónico con la información  del producto  | 
-|  |  * Se debe recibir un correo valido del dominio xxxx@gmail.com   | 
-|  |  * Se debe garantizar que cuando se va consultar el producto se solicite autenticación para garantizar la confidencialidad de los datos   | 
 
 | Identificador           | BA005                    | 
 |-------------------------|--------------------------------| 

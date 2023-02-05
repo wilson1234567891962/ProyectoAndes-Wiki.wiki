@@ -1,1 +1,1 @@
-a
+[Documento](https://uniandes-my.sharepoint.com/:p:/r/personal/w_gonzalezg_uniandes_edu_co/Documents/Proyecto%20uno/Semana%202/Proyecto1-S2-Vision%20de%20Arquitectura.pptx?d=wa036c1d9bf084d22b8495cc7e0bf16dd&csf=1&web=1&e=XdxCWw)

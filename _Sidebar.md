@@ -14,7 +14,7 @@
 #### Semana 3
 * [Hoja de trabajo escenarios de calidad](escenarios-calidad)
 * [Historias  de  usuario  (alto  nivel  funcional  y  detalladas  de  arquitectura)  ](historia-calidad)
-* [Documento de estrategia de pruebas)  ](documento-pruebas)
-* [Definición de frameworks y ambientes)  ](frameworks-ambientes)
+* [Documento de estrategia de pruebas, frameworks y ambientes)  ](documento-pruebas)
+
 
 

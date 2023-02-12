@@ -15,6 +15,8 @@
 * [Hoja de trabajo escenarios de calidad](escenarios-calidad)
 * [Historias  de  usuario](historia-calidad)
 * [Documento de estrategia de pruebas, frameworks y ambientes](documento-pruebas)
+* [Video de Sustentación](Video-de-Sustentacion-Semana-3)
+
 
 
 

@@ -20,4 +20,5 @@
 #### Semana 4
 * [Experimentos de  usuario](experimentos)
 * [Documento de estrategia de pruebas, frameworks y ambientes](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10774705/EstrategiaPruebas.pdf)
-* [Documento de estrategia de pruebas, frameworks y ambientes](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10774705/EstrategiaPruebas.pdf)
+* [Back Log de arquitectura - Escenarios de calidad ](calidad)
+

@@ -1,3 +1,11 @@
+###
+
+https://uniandes-my.sharepoint.com/:p:/g/personal/w_gonzalezg_uniandes_edu_co/EUfkqugadp5Cp842CcMmgeMBeiuckx7V-DhA8Pd1ljsJcQ?e=wwxr1r
+
+[Documento de arquitectura.pdf](https://github.com/wilson1234567891962/ProyectoAndes-Wiki/files/10774775/Documento.de.arquitectura.pdf)
+
+
+
 
 ## Historia de backlog de arquitectura
 

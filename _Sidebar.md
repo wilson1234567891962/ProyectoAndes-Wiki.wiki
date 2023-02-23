@@ -26,4 +26,4 @@
 
 #### Semana 5
 * [Experimentos de  usuario](experimentos)
-* [Documento de arquitectura refinado y detallado ](https://uniandes-my.sharepoint.com/:w:/g/personal/w_gonzalezg_uniandes_edu_co/EQPxncP0W0RBl7UI-bc6cSIBiac4Ml3NcaDG0QoA4xHFGQ?e=Lq2Vgv)
+* [Documento de arquitectura refinado y detallado](arquitec-refi)

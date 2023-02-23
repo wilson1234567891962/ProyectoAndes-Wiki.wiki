@@ -26,3 +26,4 @@
 
 #### Semana 5
 * [Experimentos de  usuario](experimentos)
+* [Documento de arquitectura refinado y detallado ](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10774705/EstrategiaPruebas.pdf)

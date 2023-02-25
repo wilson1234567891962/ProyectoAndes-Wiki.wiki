@@ -26,5 +26,5 @@
 
 #### Semana 5
 * [Experimentos de  usuario](experimentos)
-* [Documento de arquitectura refinado y detallado](arquitec-refi)
+* [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)
 * [Documento de pruebas](pruebas-r5)

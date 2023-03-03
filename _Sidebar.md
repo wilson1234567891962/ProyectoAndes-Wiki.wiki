@@ -31,3 +31,5 @@
 
 #### Semana 6
 * [Experimentos de  usuario](experimentos)
+* [Prototipos](prototipos)
+* [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)

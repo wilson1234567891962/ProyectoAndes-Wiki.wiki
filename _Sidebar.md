@@ -18,18 +18,18 @@
 * [Video de Sustentación](Video-de-Sustentacion-Semana-3)
 
 #### Semana 4
-* [Experimentos de  usuario](experimentos)
+* [Experimentos de  arquitectura](experimentos)
 * [Documento de estrategia de pruebas, frameworks y ambientes](https://github.com/wilson1234567891962/ProyectoAndes-Web/files/10774705/EstrategiaPruebas.pdf)
 * [Back Log de arquitectura - Escenarios de calidad ](calidad)
 * [Modelos de Arquitectura](S4-Modelos-de-Arquitectura)
 * [Patrones de Diseño](S4-Patrones-diseño)
 
 #### Semana 5
-* [Experimentos de  usuario](experimentos)
+* [Experimentos de  arquitectura](experimentos)
 * [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)
 * [Documento de pruebas](pruebas-r5)
 
 #### Semana 6
-* [Experimentos de  usuario](experimentos)
+* [Experimentos de  arquitectura](experimentos)
 * [Prototipos](prototipos)
 * [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)

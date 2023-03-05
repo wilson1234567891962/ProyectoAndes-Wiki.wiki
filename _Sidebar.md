@@ -33,4 +33,3 @@
 * [Experimentos uno arquitectura](experimentos)
 * [Prototipos](prototipos)
 * [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)
-* [Documento de pruebas](pruebas-r5)

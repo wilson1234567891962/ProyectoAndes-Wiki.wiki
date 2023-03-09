@@ -34,3 +34,5 @@
 * [Prototipos](prototipos)
 * [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)
 * [Video de experimento](video-expi)
+
+#### Semana 7

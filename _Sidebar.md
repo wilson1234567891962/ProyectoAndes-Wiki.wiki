@@ -36,3 +36,4 @@
 * [Video de experimento](video-expi)
 
 #### Semana 7
+* [Experimentos uno arquitectura](experimentos)

@@ -37,3 +37,4 @@
 
 #### Semana 7
 * [Experimentos uno arquitectura dos](experimentos-dos)
+* [Versión inicial del plan de trabajo Proyecto Final 2](final-dos)

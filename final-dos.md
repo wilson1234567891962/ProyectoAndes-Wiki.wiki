@@ -127,7 +127,7 @@ td
 Id HU | Enunciado | Puntos de   Historia | Sprint
 -- | -- | -- | --
 [HU001](HU001)  | Como Operador de   Almacén, quiero listar los productos almacenados, para conocer lo que hay   almacenado | 3 | Sprint 1
-HU002 | Como Operador de Almacén, quiero   buscar los productos por nombre, para encontrar los que son de mi interes | 2 | Sprint 1
+[HU002](HU002) | Como Operador de Almacén, quiero   buscar los productos por nombre, para encontrar los que son de mi interes | 2 | Sprint 1
 HU003 | Como Operador de Almacén, quiero   ver el detalle de un productos, para conocer su información detallada | 2 | Sprint 1
 HU004 | Como Operador de Logistica,   quiero listar las ordenes de compra de clientes sin deuda, para saber a   cuáles puedo programar su envio | 3 | Sprint 2
 HU005 | Como Operador de Logistica,   quiero confirmar qué ordenes voy a entregar, para confirmar el inventarios   previamente separado | 3 | Sprint 2

@@ -30,13 +30,13 @@
 * [Documento de pruebas](pruebas-r5)
 
 #### Semana 6
-* [Experimentos uno arquitectura](experimentos)
+* [Experimentos de Arquitectura #1](experimentos)
 * [Prototipos](prototipos)
 * [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)
 * [Video de experimento](video-expi)
 
 #### Semana 7
-* [Experimentos uno arquitectura dos](experimentos-dos)
-* [Versión inicial del plan de trabajo Proyecto Final 2](final-dos)
+* [Experimentos de Arquitectura #2](experimentos-dos)
+* [Plan de trabajo para Proyecto Final 2 - Versión inicial](final-dos)
 * [Documento de arquitectura refinado y detallado, y patrones](arquitec-refi)
 * [Prototipos](prototipos)

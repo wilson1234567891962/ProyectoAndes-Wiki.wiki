@@ -46,3 +46,4 @@
 * [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](final-dos)
 * [Presentación del prototipo web/móvil final](prototipos)
 * [Lecciones aprendidas](lecciones-aprendidas)
+* [Video](https://uniandes-my.sharepoint.com/:f:/g/personal/w_gonzalezg_uniandes_edu_co/EnCG8K-CyONOnMPb41e9xmkB6U3ZxK6wRO_ExRg99CwYxA?e=MwsMGb)

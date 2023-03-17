@@ -45,3 +45,4 @@
 * [Documento final de arquitectura Proyecto I](arquitec-refi)
 * [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](final-dos)
 * [Presentación del prototipo web/móvil final](prototipos)
+* [Lecciones aprendidas](lecciones-aprendidas)

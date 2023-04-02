@@ -6,7 +6,7 @@ Configuración del ambiente de trabajo DevOps
     - https://github.com/wilson1234567891962/ProyectoAndes-Backend/commits/main
     - https://github.com/wilson1234567891962/Andes---ProyectoWeb/pulls
   - Flujo de trabajo y estrategia de versionamiento - [Aqui](Flujo-de-trabajo-y-estrategia-de-versionamiento)
-  - Ejecución de pruebas 
+  - Ejecución de pruebas - [Aqui](ejecucion-de-pruebas)
 
 Evidencias de avance semanal - [Aqui](Evidencias-de-avance-semanal)
 

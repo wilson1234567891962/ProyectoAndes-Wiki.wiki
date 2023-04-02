@@ -12,4 +12,5 @@ Evidencias de avance semanal - [Aqui](Evidencias-de-avance-semanal)
 
 Tablero del Proyecto - [Abrir tablero](https://github.com/users/wilson1234567891962/projects/7)
 
-Video con evidencias
+Video con evidencias:
+- Semana 1: https://uniandes.voicethread.com/myvoice/thread/22596299 

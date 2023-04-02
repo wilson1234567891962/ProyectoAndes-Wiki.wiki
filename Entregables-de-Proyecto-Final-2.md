@@ -8,10 +8,7 @@ Configuración del ambiente de trabajo DevOps
   - Flujo de trabajo y estrategia de versionamiento - [Aqui](Flujo-de-trabajo-y-estrategia-de-versionamiento)
   - Ejecución de pruebas 
 
-Evidencias de avance semanal 
-  - Burndown chart (5 puntos) 
-  - Velocity chart (5 puntos) 
-  - Value chart (5 puntos) 
+Evidencias de avance semanal - [Aqui](Evidencias-de-avance-semanal)
 
 Tablero del Proyecto - [Abrir tablero](https://github.com/users/wilson1234567891962/projects/7)
 

@@ -12,4 +12,4 @@ Evidencias de avance semanal - [Aqui](Evidencias-de-avance-semanal)
 
 Tablero del Proyecto - [Abrir tablero](https://github.com/users/wilson1234567891962/projects/7)
 
-Video con evidencias (15 puntos)
+Video con evidencias

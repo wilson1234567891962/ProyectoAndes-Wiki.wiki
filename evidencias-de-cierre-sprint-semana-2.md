@@ -12,6 +12,13 @@
 ## Release burndown chart
 <img width="953" alt="image" src="https://user-images.githubusercontent.com/32424414/231941585-42dbb581-060b-4067-a752-5479d55d816c.png">
 
+## Code Coverage chart
 
-## Codecoverage chart
+### Coverage Proyecto Web 
+<img width="745" alt="image" src="https://user-images.githubusercontent.com/32424414/231943248-596cefac-553e-4aba-a4f9-f2b8a8febdfb.png"> 
+
+https://github.com/wilson1234567891962/Andes---ProyectoWeb/actions/runs/4694899056/jobs/8323497829
+
+### Coverage Proyecto Backend
+
 ## Retrospectiva

@@ -6,5 +6,6 @@
   - https://github.com/wilson1234567891962/ProyectoAndes-Backend/commits/main
   - https://github.com/wilson1234567891962/ProyectoAndes-Backend/pulls
 
-- Flujo de trabajo y estrategia de versionamiento  (5 puntos) 
+- Flujo de trabajo y estrategia de versionamiento - [Abrir](Flujo-de-trabajo-y-estrategia-de-versionamiento)
+
 - Ejecución de pruebas  (10 puntos) 

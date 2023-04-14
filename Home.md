@@ -1,6 +1,6 @@
 ## Proyecto final 2
 
-Puede acceder a los entregables del curso de Proyecto final 2, ingresando [aqui](Entregables-de-Proyecto-Final-2)
+Puede acceder a los entregables del curso de Proyecto final 2, ingresando al menu de la derecha
 
 
 ## Proyecto final 1

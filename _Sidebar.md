@@ -3,8 +3,7 @@
 #### Semana 1
 * [Entregables](Entregables-de-Proyecto-Final-2)
 
-#### Semana 2
-* [Historias de usuario Sprint 2](Historias-de-usuario-detalladas-del-Sprint-2)
+* [Entrega 2](Proyect-final-2---Entrega-2)
 
 ## Proyecto final 1
 

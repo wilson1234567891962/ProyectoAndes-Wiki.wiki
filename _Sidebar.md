@@ -1,8 +1,6 @@
 ## Proyecto final 2
 
-#### Semana 1
 * [Entregables](Entregables-de-Proyecto-Final-2)
-
 * [Entrega 2](Proyect-final-2---Entrega-2)
 
 ## Proyecto final 1

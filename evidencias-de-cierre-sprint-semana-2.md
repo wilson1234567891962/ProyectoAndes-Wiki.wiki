@@ -25,4 +25,9 @@ https://github.com/wilson1234567891962/Andes---ProyectoWeb/actions/runs/46948990
 
 ## Retrospectiva
 
+<img width="1003" alt="image" src="https://user-images.githubusercontent.com/32424414/232237492-9e81e834-c198-4ba4-8a57-a5138889b31c.png">
+
+<img width="979" alt="image" src="https://user-images.githubusercontent.com/32424414/232237520-8e974449-87f6-4a48-9646-c363a51c3df8.png">
+
+
 [https://miro.com/welcomeonboard/MUpTWno3T2dEMmtSRWkwYzNLODhOZHBSM2tvTWZsb1JWbmR4R[…]0Q1Q4ZXwzMDc0NDU3MzYyNTg4ODU1Njg3fDI=?share_link_id=419237069314](https://miro.com/welcomeonboard/MUpTWno3T2dEMmtSRWkwYzNLODhOZHBSM2tvTWZsb1JWbmR4RlpTTGVWMHNQd3hBSWtpVllCSTdBb2s0Q1Q4ZXwzMDc0NDU3MzYyNTg4ODU1Njg3fDI=?share_link_id=419237069314)

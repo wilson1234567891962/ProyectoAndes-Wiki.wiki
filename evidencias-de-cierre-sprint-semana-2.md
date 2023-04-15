@@ -24,3 +24,5 @@ https://github.com/wilson1234567891962/Andes---ProyectoWeb/actions/runs/46948990
 
 
 ## Retrospectiva
+
+https://miro.com/app/board/uXjVMSwrNQU=/

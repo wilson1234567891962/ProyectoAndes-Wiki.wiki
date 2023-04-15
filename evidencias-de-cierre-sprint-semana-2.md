@@ -20,5 +20,7 @@
 https://github.com/wilson1234567891962/Andes---ProyectoWeb/actions/runs/4694899056/jobs/8323497829
 
 ### Coverage Proyecto Backend
+<img width="1295" alt="image" src="https://user-images.githubusercontent.com/32424414/232233367-4f60c919-c73f-439e-bdaa-9a8f547116b3.png">
+
 
 ## Retrospectiva

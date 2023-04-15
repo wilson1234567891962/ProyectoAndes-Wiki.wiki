@@ -8,4 +8,4 @@
 
 - Flujo de trabajo y estrategia de versionamiento - [Abrir](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 
-- Ejecución de pruebas  (10 puntos) 
+- [Ejecución de pruebas](Ejecución-de-pruebas-semana-2) 

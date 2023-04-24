@@ -2,6 +2,7 @@
 
 * [Entrega 1](Entregables-de-Proyecto-Final-2)
 * [Entrega 2](Proyect-final-2---Entrega-2)
+* [Entrega 3](Proyect-final-2---Entrega-3)
 
 ## Proyecto final 1
 

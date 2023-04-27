@@ -1,3 +1,3 @@
 - [Evidencias de cierre Sprint 2](evidencias-de-cierre-sprint-2)
 - [Historias de usuario detalladas del Sprint 3](historias-de-usuario-detalladas-del-sprint-3)
-- [Tablero del Proyecto](https://github.com/users/wilson1234567891962/projects/7) 
+- [Tablero del Proyecto](https://github.com/users/wilson1234567891962/projects/7/views/3) 

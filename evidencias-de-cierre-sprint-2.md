@@ -12,6 +12,9 @@
 ## Release burndown Chart
 <img width="958" alt="imagen" src="https://user-images.githubusercontent.com/32424414/234891504-65637b13-dd8a-48dc-a63c-f6eabadffb19.png">
 
-
 ## Code Coverage chart
+
 ## Retrospectiva
+
+<img width="1001" alt="imagen" src="https://user-images.githubusercontent.com/32424414/235274244-1cea4a8e-861c-4da4-ad9c-731c2a52df80.png">
+<img width="987" alt="imagen" src="https://user-images.githubusercontent.com/32424414/235274274-7732c611-dfb9-4ae2-8eb6-40f59c6978e4.png">

@@ -13,6 +13,11 @@
 <img width="958" alt="imagen" src="https://user-images.githubusercontent.com/32424414/234891504-65637b13-dd8a-48dc-a63c-f6eabadffb19.png">
 
 ## Code Coverage chart
+<img width="997" alt="imagen" src="https://user-images.githubusercontent.com/32424414/235276678-a655089d-b096-4e7c-b7c7-78de6f3be421.png">
+<img width="997" alt="imagen" src="https://user-images.githubusercontent.com/32424414/235276701-76ba495c-33b7-40ab-bbfc-1dd5b989b226.png">
+<img width="997" alt="imagen" src="https://user-images.githubusercontent.com/32424414/235276708-23ea9775-4dfe-4727-848b-fa8d6e4f4568.png">
+
+https://github.com/wilson1234567891962/Andes---ProyectoWeb/actions/runs/4822470500/jobs/8589741822
 
 ## Retrospectiva
 

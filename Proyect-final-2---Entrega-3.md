@@ -1,4 +1,4 @@
-## Proyect final 3 - Entrega 3
+## Proyect final 2 - Entrega 3
 
 - [Configuración del ambiente de trabajo DevOps](Configuracion-del-ambiente-de-trabajo-devOps-semana-3)
 - [Evidencias de avance semanal](evidencias-de-avance-semanal-semana-3)

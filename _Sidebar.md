@@ -6,6 +6,7 @@
 * [Entrega 4](Proyect-final-2---Entrega-4)
 * [Entrega 5](Proyect-final-2---Entrega-5)
 * [Entrega 6](Proyect-final-2---Entrega-6)
+* [Entrega 6](Proyect-final-2---Entrega-7)
 
 ## Proyecto final 1
 

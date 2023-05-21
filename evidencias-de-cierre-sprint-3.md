@@ -17,3 +17,8 @@
 
 ## Retrospectiva
 
+<img width="1005" alt="image" src="https://github.com/wilson1234567891962/ProyectoAndes-Wiki/assets/32424414/cc46a643-8c17-444f-9eb6-ae512f2f854b">
+
+<img width="994" alt="image" src="https://github.com/wilson1234567891962/ProyectoAndes-Wiki/assets/32424414/9b11f370-23d7-4597-b0ae-d7ee2a6f562a">
+
+https://miro.com/app/board/uXjVMGxSSlo=/?share_link_id=376819090568

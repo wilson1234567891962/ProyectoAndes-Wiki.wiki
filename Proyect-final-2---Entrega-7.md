@@ -2,4 +2,4 @@
 - [Evidencias de cierre Sprint 3](evidencias-de-cierre-sprint-3)
 - [Documentación del producto final](documentacion-del-producto-final-semana7)
 - [Tablero del Proyecto](https://github.com/users/wilson1234567891962/projects/7/views/5) 
-- [Video con evidencias incluido funcionalidad](https://uniandes.voicethread.com/myvoice/thread/22830056) 
+- [Video con evidencias incluido funcionalidad](https://uniandes.voicethread.com/myvoice/thread/22983242) 

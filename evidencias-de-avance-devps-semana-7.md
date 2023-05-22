@@ -13,4 +13,5 @@
 
 - Flujo de trabajo y estrategia de versionamiento - [Abrir](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 
-- Ejecución de pruebas
+- [Ejecución de pruebas](ejecución-de-pruebas-semana-7) 
+
